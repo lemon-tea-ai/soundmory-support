@@ -3,7 +3,7 @@ const toggle = document.querySelector("#clip-toggle");
 const wave = document.querySelector("#wave");
 const feedback = document.querySelector("#feedback");
 const copyButton = document.querySelector("#copy-passage");
-const heights = [20, 8, 17, 13, 4, 16, 4, 6, 27, 10, 9, 3, 3, 6, 16, 8, 20, 19, 6, 6, 12, 8, 3, 7, 7, 9, 6, 9, 7, 4, 7, 3];
+const heights = [3, 3, 3, 3, 17, 22, 13, 27, 15, 15, 11, 16, 15, 3, 3, 3, 3, 8, 27, 11, 24, 13, 9, 3, 3, 20, 15, 18, 17, 8, 3, 3];
 
 for (const height of heights) {
   const bar = document.createElement("i");

@@ -5,7 +5,7 @@ const hits = document.querySelector("#hits");
 const audio = document.querySelector("#sample-audio");
 const passages = [
   { start: 0, words: "I think I want to take the slower route." },
-  { start: 2.86, words: "It’s so much quieter this way, and it gives me time to think." }
+  { start: 5.42, words: "It’s so much quieter this way, and it gives me time to think." }
 ];
 function searchable(text) {
   return text.toLowerCase().replaceAll("’", "'");
