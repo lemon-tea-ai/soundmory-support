@@ -1,1 +1,57 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Record on Apple Watch. Read on iPhone. · Soundmory</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head><body><header><a class="brand" href="./"><img alt="" src="icon.png">Soundmory</a><nav aria-label="Main"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header><main><section class="hero"><div><p class="kicker">Apple Watch + iPhone</p><h1>Find the words you wanted to remember.</h1><p class="lead">Record on your wrist. Read the transcript on your iPhone. Tap a passage to hear it again.</p><a class="button" href="support.html">Get started</a></div><img class="screen" src="replay.jpg" alt="Soundmory showing a selected transcript passage and its audio player"></section><section class="features"><div><h2>Mark it as it happens</h2><p>Tap your Watch during a recording to leave a bookmark.</p></div><div><h2>Search your day</h2><p>Find a phrase in your Library and return to the original audio.</p></div><div><h2>Transcribe on device</h2><p>Your paired iPhone creates the transcript. You choose what to export.</p></div></section></main><footer>Soundmory for Apple Watch and iPhone · <a href="mailto:soundmory@gmail.com">Contact</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soundmory — Apple Watch recordings you can search on iPhone</title>
+  <meta name="description" content="Record a thought on Apple Watch. Soundmory transcribes on your iPhone so you can search a phrase, replay the original audio, and choose what to share with AI.">
+  <link rel="canonical" href="https://lemon-tea-ai.github.io/soundmory-support/">
+  <meta property="og:title" content="Soundmory — Apple Watch recordings you can search on iPhone">
+  <meta property="og:description" content="Record a thought on Apple Watch. Soundmory transcribes on your iPhone so you can search a phrase, replay the original audio, and choose what to share with AI.">
+  <meta property="og:url" content="https://lemon-tea-ai.github.io/soundmory-support/">
+  <meta property="og:image" content="https://lemon-tea-ai.github.io/soundmory-support/assets/morning-walk.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead shell">
+    <a class="brand" href="./" aria-label="Soundmory home"><img src="assets/soundmory.svg" alt="" width="52" height="52"><span>Soundmory</span></a>
+    <nav aria-label="Main"><a href="find-a-phrase.html">Guide</a><a href="our-story.html">Our story</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="intro">
+        <h1 id="hero-title"><span>Find the thought</span> <span>you had on that walk.</span></h1>
+        <p>Record on Apple Watch. Search a few words on your iPhone and tap to hear what you said.</p>
+        <a class="store-button" href="https://apps.apple.com/app/id6836648284">View on the App Store</a>
+      </div>
+      <figure class="moment">
+        <img class="walk-photo" src="assets/morning-walk.webp" width="1536" height="1024" fetchpriority="high" alt="An Apple Watch on a sunlit morning walk">
+        <figcaption class="clip-bar">
+          <a id="clip-toggle" class="clip-toggle" href="assets/morning-walk.mp3" aria-label="Play the Morning walk sample"><svg class="icon-play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.8 19 12 8 19.2z" fill="currentColor" stroke="none"/></svg><svg class="icon-pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 5.8v12.4m7-12.4v12.4" stroke-width="3.4"/></svg></a>
+          <div id="wave" class="wave" aria-hidden="true"></div>
+          <time datetime="08:42">8:42 AM</time>
+          <span class="clip-words">I think I want to take the slower route.</span>
+        </figcaption>
+        <audio id="morning-audio" preload="none" src="assets/morning-walk.mp3"></audio>
+      </figure>
+    </section>
+    <section class="backstory" aria-labelledby="backstory-title">
+      <div class="backstory-copy">
+        <h2 id="backstory-title">Give AI the backstory.</h2>
+        <p>Keep a thought in your own words. Come back to it yourself, or choose a passage to share with AI.</p>
+      </div>
+      <div class="passage">
+        <div class="note-head"><h3>Morning walk</h3><button id="copy-passage" class="copy-button" type="button" hidden><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="12" height="15" rx="2.5"/><rect x="3" y="7" width="13" height="14" rx="2.5" fill="var(--paper-card)"/></svg><span>Copy passage</span></button></div>
+        <blockquote id="passage-text">I think I want to take <mark>the slower route.</mark> It’s so much quieter this way, and it gives me time to think.</blockquote>
+      </div>
+      <a class="guide-link" href="find-a-phrase.html">How to find a phrase in an Apple Watch recording <svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6m-10 0h10v10"/></svg></a>
+    </section>
+    <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+  </main>
+  <footer class="footer shell"><span>Soundmory</span><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:soundmory@gmail.com">Contact</a></nav></footer>
+</body>
+</html>
