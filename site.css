@@ -59,6 +59,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, video:focus-visible,
 .intro p { font-size: clamp(1.12rem, 1.87vw, 1.98rem); margin-block: clamp(1.25rem, 2.1vw, 2.15rem) clamp(1.7rem, 2.55vw, 2.7rem); }
 .store-button { display: inline-flex; align-items: center; background: #26231f; color: white; padding: .62em 1.25em; border-radius: .55em; font-size: clamp(1.13rem, 1.8vw, 1.87rem); font-weight: 650; letter-spacing: -.018em; text-decoration: none; }
 .store-button:hover { background: #453c32; }
+.store-button + .price-note { max-width: 38em; margin: .65rem 0 0; color: var(--muted); font: 1rem/1.45 var(--sans); letter-spacing: normal; }
 .moment { margin: 0; position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 1.54; border-radius: clamp(.85rem, 1.25vw, 1.35rem); background: #493b25; color: white; }
 .walk-photo { width: 100%; height: 100%; object-fit: cover; display: block; }
 .moment::after { content: ""; position: absolute; inset: 52% 0 0; z-index: 0; background: linear-gradient(transparent, rgb(28 19 10 / .72)); pointer-events: none; }
